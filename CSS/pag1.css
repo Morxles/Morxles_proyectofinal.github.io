@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #333333; /* Un gris oscuro para que los textos se lean bien */
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  color: #c0392b; /* Un tono rojizo que se acopla con los planetas rocosos y Marte */
+  margin-top: 10px;
+}
+
+p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 15px auto; /* Centra el bloque de texto */
+  line-height: 1.5;
+}
+
+
+img {
+  width: 500px;
+  max-width: 95%; /* Si abres la página en un celular, la imagen se adaptará para no salirse */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Una sombra suave para darle profundidad */
+  margin-bottom: 10px;
+}
+
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #cccccc;
+  margin: 30px auto;
+  width: 80%;
+}

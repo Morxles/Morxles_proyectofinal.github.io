@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #333333; /* Color oscuro para facilitar la lectura */
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  color: #d35400; /* Un naranja brillante/fuego que representa al Sol */
+  margin-top: 10px;
+}
+
+p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 15px auto; /* Centra los bloques de texto */
+  line-height: 1.5;
+}
+
+/* ==========================================
+   IMÁGENES Y MULTIMEDIA (Videos)
+   ========================================== */
+img {
+  width: 500px;
+  max-width: 95%; /* Hace la imagen responsiva */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 10px;
+}
+
+/* Estilos especiales para el video de YouTube */
+iframe {
+  max-width: 100%; /* Evita que el video se rompa o se salga en pantallas pequeñas */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin-top: 10px;
+}
+
+/* ==========================================
+   ENLACES Y NAVEGACIÓN (Pie de página)
+   ========================================== */
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #cccccc;
+  margin: 30px auto;
+  width: 80%;
+}
+
+/* Diseño unificado para los enlaces de navegación */
+a {
+  display: inline-block; /* Los alinea de lado a lado */
+  margin: 10px 20px;
+  padding: 8px 16px;
+  color: #0066cc;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+/* Efecto hover al posicionar el mouse */
+a:hover {
+  text-decoration: underline;
+  color: #004499;
+  background-color: #e3f2fd; /* Fondo sutil para simular un botón */
+}

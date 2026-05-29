@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #333333; /* Color oscuro para facilitar la lectura */
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  color: #8e44ad; /* Un tono morado cósmico perfecto para asteroides y cometas lejanos */
+  margin-top: 10px;
+}
+
+p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 15px auto; /* Centra el bloque de texto */
+  line-height: 1.5;
+}
+
+
+img {
+  width: 500px;
+  max-width: 95%; /* Evita que las imágenes se desborden en pantallas de móviles */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Aporta una ligera sombra para dar volumen */
+  margin-bottom: 10px;
+}
+
+/* ==========================================
+   ENLACES Y NAVEGACIÓN (Pie de página)
+   ========================================== */
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #cccccc;
+  margin: 30px auto;
+  width: 80%;
+}
+
+/* Diseño unificado para los enlaces inferiores */
+a {
+  display: inline-block; /* Los coloca uno al lado del otro */
+  margin: 10px 20px;
+  padding: 8px 16px;
+  color: #0066cc;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+/* Comportamiento al pasar el cursor */
+a:hover {
+  text-decoration: underline;
+  color: #004499;
+  background-color: #e3f2fd; /* Fondo azul suave interactivo */
+}

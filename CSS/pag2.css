@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #333333; /* Gris oscuro para una lectura cómoda */
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  color: #2980b9; /* Un tono azul espacio ideal para Júpiter, Saturno y compañía */
+  margin-top: 10px;
+}
+
+p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 15px auto; /* Centra el texto */
+  line-height: 1.5;
+}
+
+
+img {
+  width: 500px;
+  max-width: 95%; /* Hace que la imagen sea responsiva en pantallas móviles */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Sombra para resaltar los planetas */
+  margin-bottom: 10px;
+}
+
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #cccccc;
+  margin: 30px auto;
+  width: 80%;
+}
+
+/* Estilo unificado para los enlaces de navegación */
+a {
+  display: inline-block; /* Permite alinearlos uno al lado del otro */
+  margin: 10px 20px;
+  padding: 8px 16px;
+  color: #0066cc;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+/* Efecto hover al pasar el mouse */
+a:hover {
+  text-decoration: underline;
+  color: #004499;
+  background-color: #e3f2fd; /* Fondo sutil para que parezca un botón interactivo */
+}
